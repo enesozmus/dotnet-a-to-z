@@ -6,7 +6,7 @@
 
 **Son güncelleme:** 2026-12-05 · **Oturum:** #1
 **Mevcut konu:** 00.01 — The .NET ecosystem (devam ediyor)
-**İlerleme:** 0 / 158 konu · Son commit: `docs: add roadmap, mentor prompt and handoff note` (bu dosya)
+**İlerleme:** 0 / 158 konu · Son commit: `docs(ai): update handoff note after repo setup` (bu dosya)
 
 ---
 
@@ -30,14 +30,18 @@
 4. `8c5a426` `chore(00): pin .NET SDK and add solution` — `global.json` repoda hep .NET 10 SDK'sının kullanılmasını sağlar (`latestFeature`: daha yeni 10.0 yamaları kabul, 11'e geçiş yok). `.slnx` .NET 10'un yeni XML solution biçimi.
 5. `7b5e39f` `chore(00): add shared build settings and editorconfig` — `Directory.Build.props` tüm projelere Nullable, ImplicitUsings, TreatWarningsAsErrors ve AnalysisLevel=latest uygular; `.editorconfig` kod stilini tanımlar.
 6. Commit'e Türkçe açıklama bloğu `</Project>`'ten sonra girmişti. Kısa İngilizce yorumlarla düzeltip `git commit --amend --no-edit` ve `git push --force-with-lease` ile son commit'i yeniden yazdım. `--force-with-lease` yalnızca uzakta başkasının değişikliği yoksa ezer; paylaşılan dallarda geçmiş yeniden yazılmaz.
+7. `72f5324` `docs: add roadmap, mentor prompt and handoff note` — yol haritası köke, AI dokümanları `docs/ai/` altına. `README.md`'yi bu commit'e katmadım: commit'e yalnızca `git add` ile seçilen dosyalar girer (staging area).
+8. `1e72b42` `docs: add project readme` — reponun vitrini: amaç, ilerleme tablosu, çalışma yöntemi, AI kullanımı hakkında şeffaflık notu.
 
 **Dersler**
 - `code dosya` komutu kaydetmeyi beklemez; commit'ten önce `git diff` ile değişikliği kontrol et.
+- `LF will be replaced by CRLF` uyarısı hata değil: `.gitattributes` sayesinde depo LF saklar, Windows'taki çalışma kopyası CRLF kullanır.
+- `git log` çıktısındaki `(HEAD -> main, origin/main)`: yerel ve GitHub'daki dal aynı commit'te, gönderilmemiş iş yok.
 - Kod ve yapılandırma dosyalarında yorumlar İngilizce ve ilgili satırın üstünde; uzun Türkçe açıklamalar konu README'lerine.
 - İlk `dotnet` komutu ASP.NET Core HTTPS geliştirme sertifikasını oluşturdu; `dotnet dev-certs https --trust` Modül 11'e kaldı.
 
 ## 3. Yarım kalan iş
-- Bu dosyanın commit'ini (`docs: add roadmap, mentor prompt and handoff note`) push et, ardından 8. adım: `README.md` → `docs: add project readme`.
+- GitHub'da repo **About** bölümüne açıklama ve konu etiketleri ekle: `dotnet`, `csharp`, `aspnetcore`, `backend`, `learning-journey`.
 - VS Code'da **Insert Final Newline** ayarını aç. `Directory.Build.props` sonunda satır sonu yok; bir sonraki değişiklikte düzelecek.
 - PowerShell'i bundan sonra yönetici olmadan aç. "detected dubious ownership" hatası çıkarsa sebebi klasörün yönetici olarak oluşturulması.
 - 00.01 için konu README'si ve pekiştirme soruları henüz yapılmadı.
@@ -55,6 +59,7 @@ _Oturum başında 3 soru sorulur. Aralık: sonraki oturum → 1 hafta → 1 ay �
 | 00.01 | .NET 8'i kaldırırsam `net8.0` uygulamam ne olur? İki çözümü nedir? | sonraki oturum | oturum #2 |
 | 00.06 | `global.json`'daki `rollForward: latestFeature` ne yapar? | sonraki oturum | oturum #2 |
 | 00.05 | `--force` ile `--force-with-lease` farkı nedir? Geçmişi yeniden yazmak ne zaman kabul edilmez? | sonraki oturum | oturum #2 |
+| 00.05 | `.gitattributes`'taki `* text=auto` ne yapar? `LF will be replaced by CRLF` uyarısı neden çıkar? | sonraki oturum | oturum #2 |
 
 ## 6. Kararlar
 | Tarih | Karar | Neden |
