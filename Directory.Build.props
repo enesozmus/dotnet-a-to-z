@@ -1,0 +1,13 @@
+<Project>
+  <!-- Shared settings applied to every project in this repository. -->
+  <PropertyGroup>
+    <!-- Warn when a possibly-null value is used without a check. -->
+    <Nullable>enable</Nullable>
+    <!-- Add common usings (System, System.Linq, ...) automatically. -->
+    <ImplicitUsings>enable</ImplicitUsings>
+    <!-- Treat every warning as a build error. -->
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <!-- Enable the latest built-in code analyzers. -->
+    <AnalysisLevel>latest</AnalysisLevel>
+  </PropertyGroup>
+</Project>
